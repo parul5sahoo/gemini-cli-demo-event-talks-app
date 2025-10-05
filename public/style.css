@@ -1,0 +1,84 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+header h1 {
+  margin: 0;
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.search-container {
+  margin-bottom: 2rem;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.schedule-container {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.talk, .break {
+  background-color: #fff;
+  border-left: 5px solid #333;
+  padding: 1.5rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.break {
+  border-left-color: #f0ad4e;
+  text-align: center;
+  font-weight: bold;
+}
+
+.talk-time {
+  font-weight: bold;
+  color: #555;
+}
+
+.talk-title {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.talk-speakers {
+  font-style: italic;
+  color: #777;
+}
+
+.talk-categories {
+  margin-top: 1rem;
+}
+
+.talk-categories span {
+  background-color: #eee;
+  color: #333;
+  padding: 0.3rem 0.6rem;
+  border-radius: 3px;
+  font-size: 0.9rem;
+  margin-right: 0.5rem;
+}
